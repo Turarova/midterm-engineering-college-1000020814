@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registration — Engineering College</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/styles.css" rel="stylesheet" />
+  <script src="../assets/script.js"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="../index.html">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="me-2">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor" opacity="0.3"/>
+          <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Engineering College</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="primaryNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="navLinks">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about-programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+          <li class="nav-item"><a class="nav-link" href="student-life.html">Student Life</a></li>
+          <li class="nav-item"><a class="nav-link active" href="registration.html">Registration</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle theme">
+              <span id="themeIcon">🌙</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" class="py-5 mt-5">
+    <section class="container py-4">
+      <header class="mb-4">
+        <h1 class="display-6">Registration</h1>
+        <p class="lead">Complete the form to create your applicant profile.</p>
+      </header>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card">
+            <div class="card-body p-4">
+              <form id="registrationForm" class="needs-validation" novalidate aria-describedby="regFeedback">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">Full Name</label>
+                    <input id="fullName" name="fullName" type="text" class="form-control" autocomplete="name" required />
+                    <div class="invalid-feedback">Please enter your full name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input id="email" name="email" type="email" class="form-control" autocomplete="email" required />
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">Phone</label>
+                    <input id="phone" name="phone" type="tel" class="form-control" inputmode="tel" placeholder="+1 555 123 4567" required />
+                    <div class="invalid-feedback">Please enter your phone number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="program" class="form-label">Desired Program</label>
+                    <select id="program" name="program" class="form-select" required>
+                      <option value="">Choose…</option>
+                      <option>Electrical Engineering (B.Sc.)</option>
+                      <option>Mechanical Engineering (B.Sc.)</option>
+                      <option>Computer Engineering (B.Sc.)</option>
+                      <option>AI & Robotics (M.Sc.)</option>
+                      <option>Power Systems (M.Sc.)</option>
+                    </select>
+                    <div class="invalid-feedback">Please choose a program.</div>
+                  </div>
+
+                  <fieldset class="col-md-6">
+                    <legend class="form-label fs-6 mb-1">Study Mode</legend>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="mode" id="modeFull" value="full" required />
+                      <label class="form-check-label" for="modeFull">Full-time</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="mode" id="modePart" value="part" />
+                      <label class="form-check-label" for="modePart">Part-time</label>
+                    </div>
+                    <div class="invalid-feedback d-block">Please select a study mode.</div>
+                  </fieldset>
+
+                  <div class="col-md-6">
+                    <label for="intake" class="form-label">Intended Intake</label>
+                    <input id="intake" name="intake" type="date" class="form-control" required />
+                    <div class="invalid-feedback">Please select your intended start date.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="password" class="form-label">Password</label>
+                    <input id="password" name="password" type="password" class="form-control" minlength="8" required aria-describedby="pwHelp" />
+                    <div id="pwHelp" class="form-text">Minimum 8 characters.</div>
+                    <div class="invalid-feedback">Please provide a password (min 8 characters).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="confirmPassword" class="form-label">Confirm Password</label>
+                    <input id="confirmPassword" name="confirmPassword" type="password" class="form-control" required />
+                    <div class="invalid-feedback">Passwords must match.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="referral" class="form-label">How did you hear about us? (Optional)</label>
+                    <input id="referral" name="referral" type="text" class="form-control" placeholder="Friend, social media, fair…" />
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="agree" id="agree" required />
+                      <label class="form-check-label" for="agree">I agree to the <a href="#" class="link-primary">terms & privacy policy</a>.</label>
+                      <div class="invalid-feedback">You must agree before submitting.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button id="registerBtn" class="btn btn-brand" type="submit" disabled>Create Account</button>
+                  </div>
+                </div>
+
+                <div class="visually-hidden" aria-live="polite" aria-atomic="true" id="regFeedback"></div>
+              </form>
+
+              <div id="regSuccess" class="alert alert-success mt-4 d-none" role="alert" tabindex="-1">
+                ✅ Your registration was received. Check your email to verify your account.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="backToTop" class="btn btn-brand back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <footer class="py-4 bg-dark text-light">
+    <div class="container small d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+      <p class="mb-0">© <span id="year"></span> Engineering College</p>
+      <a class="link-light" href="faq.html">FAQ</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/script.js"></script>
+</body>
+</html>
